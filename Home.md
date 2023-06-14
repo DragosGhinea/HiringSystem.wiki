@@ -2,16 +2,16 @@
 
 - Crearea de [user stories](https://github.com/DragosGhinea/HiringSystem/wiki/userstories) + [backlog](https://github.com/users/DragosGhinea/projects/1)
 - [Diagrama UML a entitatilor prezente in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UMLDiagram.pdf), [Diagrama UML pentru modul in care utilizatorii navigheaza in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UserFlowDiagram.pdf)
-- In procesul de dezvoltare, am folosit sistemul de control al versiunilor **Git**, oferit de platforma **GitHub**. Istoricul **pull-request-urilor** aferente fiecarui **epic**, poate fi consultat [aici](https://github.com/DragosGhinea/HiringSystem/pulls)
+- In procesul de dezvoltare, am folosit sistemul de control al versiunilor **Git**, oferit de platforma **GitHub**. Istoricul **pull-request-urilor** aferente fiecarui **epic**, poate fi consultat [aici](https://github.com/DragosGhinea/HiringSystem/pulls).
 - Testare automata: (...)
 - **Raportare de bug-uri** si rezolvarea acestora cu pull request: (...)
-- **Refactorizare**: in cadrul [acestui commit](https://github.com/DragosGhinea/HiringSystem/pull/1/commits/a5332335d0d5759caae10670aca7c36900422669), am introdus utilizarea tipurilor generice in implementarea serviciilor, pentru a evita duplicarea metodelor comune tuturor entitatilor. In ceea ce priveste standardele la nivel de scriere a codului, am urmat cele expuse in acest [ghid specific Java](https://www.baeldung.com/java-clean-code).
+- **Refactorizare**: in cadrul [acestui commit](https://github.com/DragosGhinea/HiringSystem/pull/1/commits/a5332335d0d5759caae10670aca7c36900422669), am introdus utilizarea tipurilor generice in implementarea serviciilor, pentru a evita duplicarea metodelor comune tuturor entitatilor. In ceea ce priveste standardele la nivel de scriere a codului, am urmat cele expuse in [acest ghid specific Java](https://www.baeldung.com/java-clean-code).
 - **Comentarii in cod**: Am documentat secventele de cod importante pentru logica proiectului, in [acest commit](...).
 - **Design patters**: 
--- chain of responsability: spring security
--- object pool: hikaricp
--- singleton: dependency injection/spring beans
--- observer: interview conference sockets
--- decorator: axios
--- bridge pattern: hibernate
+  + chain of responsability: spring security
+  + object pool: hikaricp
+  + singleton: dependency injection/spring beans
+  + observer: interview conference sockets
+  + decorator: axios
+  + bridge pattern: hibernate
 - **Folosirea unui tool de AI**: Am folosit **ChatGPT** pentru generarea de comentarii (care au fost, ulterior, ajustate manual), si, de asemenea, pentru generarea unor texte place-holder, utile pentru a evalua design-ul creat.
