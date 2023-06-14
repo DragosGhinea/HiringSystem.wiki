@@ -6,7 +6,7 @@
   + [Modul in care utilizatorii navigheaza in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UserFlowDiagram.pdf)
 - In procesul de dezvoltare, am folosit sistemul de control al versiunilor **Git**, oferit de platforma **GitHub**.\
   Istoricul **pull-request-urilor** aferente fiecarui **branch** (asociat unui epic), poate fi consultat [aici](https://github.com/DragosGhinea/HiringSystem/pulls).
-- Testare automata: (...)
+- Testare automata: JUnit si Mockito
 - **Raportare de bug-uri** si rezolvarea acestora cu pull request: (...)
 - **Refactorizare**: in cadrul [acestui commit](https://github.com/DragosGhinea/HiringSystem/pull/1/commits/a5332335d0d5759caae10670aca7c36900422669), am introdus utilizarea tipurilor generice in implementarea serviciilor, pentru a evita duplicarea metodelor comune tuturor entitatilor. In ceea ce priveste standardele de scriere a codului, am urmat cele expuse in [acest ghid specific Java](https://www.baeldung.com/java-clean-code).
 - **Comentarii in cod**: Am documentat secventele de cod esentiale pentru logica aplicatiei, in [acest commit](...).
@@ -15,10 +15,11 @@
   + object pool: hikaricp
   + singleton: dependency injection/spring beans
   + observer: interview conference sockets
-  + decorator: axios
+  + decorator: jwtInterceptor
   + bridge pattern: hibernate
 - **Folosirea unui tool de AI**:\
   Am folosit **ChatGPT** pentru generarea de:
   + entitati, cu ajutorul seederelor
   + comentarii (care au fost, ulterior, ajustate manual)
   + texte place-holder, utile pentru a evalua design-ul creat
+  + template-uri html pentru email-uri
