@@ -9,7 +9,7 @@
 - Testare automata: (...)
 - **Raportare de bug-uri** si rezolvarea acestora cu pull request: (...)
 - **Refactorizare**: in cadrul [acestui commit](https://github.com/DragosGhinea/HiringSystem/pull/1/commits/a5332335d0d5759caae10670aca7c36900422669), am introdus utilizarea tipurilor generice in implementarea serviciilor, pentru a evita duplicarea metodelor comune tuturor entitatilor. In ceea ce priveste standardele la nivel de scriere a codului, am urmat cele expuse in [acest ghid specific Java](https://www.baeldung.com/java-clean-code).
-- **Comentarii in cod**: Am documentat secventele de cod importante pentru logica proiectului, in [acest commit](...).
+- **Comentarii in cod**: Am documentat secventele de cod esentiale pentru logica aplicatiei, in [acest commit](...).
 - **Design patters**: 
   + chain of responsability: spring security
   + object pool: hikaricp
