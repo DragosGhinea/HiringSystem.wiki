@@ -8,7 +8,7 @@
   Istoricul **pull-request-urilor** aferente fiecarui **branch** (asociat unui epic), poate fi consultat [aici](https://github.com/DragosGhinea/HiringSystem/pulls).
 - Testare automata: JUnit si Mockito
 - **Refactorizare**: in cadrul [acestui commit](https://github.com/DragosGhinea/HiringSystem/pull/1/commits/a5332335d0d5759caae10670aca7c36900422669), am introdus utilizarea tipurilor generice in implementarea serviciilor, pentru a evita duplicarea metodelor comune tuturor entitatilor. In ceea ce priveste standardele de scriere a codului, am urmat cele expuse in [acest ghid specific Java](https://www.baeldung.com/java-clean-code).
-- **Comentarii in cod**: Am documentat secventele de cod esentiale pentru logica aplicatiei, in [acest commit](https://github.com/DragosGhinea/HiringSystem/pull/27/commits/d8e48652d1ea708d44224b25f411327fb1e65492).
+- **Comentarii in cod**: Am documentat metodele esentiale pentru logica de business a aplicatiei, si pe cele care asigura securitatea, in [acest commit](https://github.com/DragosGhinea/HiringSystem/pull/27/commits/d8e48652d1ea708d44224b25f411327fb1e65492).
 - **Design patters**: 
   + chain of responsability: spring security
   + object pool: hikaricp
