@@ -3,7 +3,7 @@
 - Crearea de [user stories](https://github.com/DragosGhinea/HiringSystem/wiki/User-stories) + [backlog](https://github.com/users/DragosGhinea/projects/1)
 - **Diagrame** UML pentru:
   + [Entitatile prezente in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UMLEntities.drawio.svg)
-  + [Modul in care utilizatorii navigheaza in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UserFlowDiagram.pdf)
+  + [Modul in care utilizatorii navigheaza in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UMLUserFlow.drawio.svg)
 - In procesul de dezvoltare, am folosit sistemul de control al versiunilor **Git**, oferit de platforma **GitHub**.\
   Istoricul **pull-request-urilor** aferente fiecarui **branch** (asociat unui epic), poate fi consultat [aici](https://github.com/DragosGhinea/HiringSystem/pulls).
 - Testare automata: JUnit si Mockito
