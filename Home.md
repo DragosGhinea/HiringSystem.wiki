@@ -1,6 +1,6 @@
 # In cadrul proiectului, am indeplinit urmatoarele cerinte:
 
-- Crearea de [user stories](https://github.com/DragosGhinea/HiringSystem/wiki/userstories) + [backlog](https://github.com/users/DragosGhinea/projects/1)
+- Crearea de [user stories](https://github.com/DragosGhinea/HiringSystem/wiki/User-stories) + [backlog](https://github.com/users/DragosGhinea/projects/1)
 - **Diagrame** UML pentru:
   + [Entitatile prezente in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UMLDiagram.pdf)
   + [Modul in care utilizatorii navigheaza in aplicatie](https://github.com/DragosGhinea/HiringSystem/blob/main/docs/UserFlowDiagram.pdf)
