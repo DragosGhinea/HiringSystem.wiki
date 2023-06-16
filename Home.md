@@ -1,3 +1,6 @@
+# Demo
+Pentru demo folosim inregistrarea prezentarii: [Prezentare MDS](https://www.youtube.com/watch?v=y6ecpX878c8)
+
 # In cadrul proiectului, am indeplinit urmatoarele cerinte:
 
 - Crearea de [user stories](https://github.com/DragosGhinea/HiringSystem/wiki/User-stories) + [backlog](https://github.com/users/DragosGhinea/projects/1)
